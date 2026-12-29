@@ -1,0 +1,10 @@
+node{
+stage('clone java project') {
+  git branch: 'main', url: 'https://github.com/maha4dsvc/SpringLogin.git'
+}
+
+stage('Execute maven targets') {
+   sh 'mvn clean install'
+}
+    
+}
